@@ -101,7 +101,7 @@ There are 2 possibilities:
 
 ## compile soprano with qt5
 
-Afterwards, clone the soprano repository, patch it for qt5-support, build and install it:
+Afterwards, clone the soprano repository, patch it for qt5-support, build and install it. The two patches you need [add qt5-plugin export makros](soprano-qt5-plugin-export.patch) and [adjust the pkgconfig file](soprano-qt5-pkgconfig.patch). FYI: The export patch is written by Denis Kuplyakov and originally [posted on the soprano mailing list](https://sourceforge.net/p/soprano/mailman/message/34300874/).
 
 ```bash
 mkdir soprano_qt5 && cd soprano_qt5
