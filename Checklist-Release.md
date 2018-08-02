@@ -1,4 +1,4 @@
-# Checklist to Release or Merge in Master
+# Checklist to Release or Merge to Master
 
 * Check state of CI and CI config file
 * All review comments have to be solved.
