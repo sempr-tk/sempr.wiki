@@ -7,3 +7,6 @@
 * Check if Readme and Manifest file are still correct.
 * Update ChangeLog
 * For Release: Review changes of the documentation.
+
+After a release:
+* Remove merged feature branches.
