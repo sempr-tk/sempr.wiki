@@ -5,8 +5,10 @@
 * Compile it and run tests locally
 * Check if PkgConfig file is up to date
 * Check if Readme and Manifest file are still correct.
+
+Additional points for a release:
 * Update ChangeLog
-* For Release: Review changes of the documentation.
+* Review changes of the documentation (in code and readme).
 
 After a release:
 * Remove merged feature branches.
