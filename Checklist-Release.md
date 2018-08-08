@@ -5,4 +5,5 @@
 * Compile it and run tests locally
 * Check if PkgConfig file is up to date
 * Check if Readme and Manifest file are still correct.
+* Update ChangeLog
 * For Release: Review changes of the documentation.
