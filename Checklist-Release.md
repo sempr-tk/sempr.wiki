@@ -12,3 +12,8 @@ Additional points for a release:
 
 After a release:
 * Remove merged feature branches.
+
+
+References:
+ - [Semantic Versioning](https://semver.org/#semantic-versioning-200)
+ - [Keep Changelog](https://keepachangelog.com/en/1.0.0/)
