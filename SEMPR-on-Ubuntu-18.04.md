@@ -13,3 +13,4 @@ based on [Issue #41](https://github.com/sempr-tk/sempr/issues/41) this page will
 - Set ODB GCC Plugin to GCC5
   - Add ```list(APPEND ODB_ARGS -x "${CMAKE_CXX_COMPILER}")``` to the ```UseODB.cmake```
 - Configure CMake for the GGC5 Compiler
+  - ```cmake -DCMAKE_C_COMPILER=/usr/bin/gcc-5 -DCMAKE_CXX_COMPILER=/usr/bin/g++-5 ...```
