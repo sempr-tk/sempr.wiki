@@ -1,4 +1,4 @@
-# Compiling SEMPR with qt5
+# Compiling SEMPR with Qt5
 
 The only part restricting the version of qt (and which originally introduced qt to sempr) is the RDF stuff, namely soprano. Soprano 2.9.4 (latest release, quite a few years old) relies on qt4, but on the [kde-repo](https://github.com/KDE/soprano) a commit exists that should enable compilation with qt5.
 
