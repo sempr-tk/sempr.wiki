@@ -14,3 +14,12 @@ based on [Issue #41](https://github.com/sempr-tk/sempr/issues/41) this page will
   - Add ```list(APPEND ODB_ARGS -x "${CMAKE_CXX_COMPILER}")``` to the ```UseODB.cmake``` (see [here](https://github.com/sempr-tk/sempr/commit/8802f37e5a9e8ac7eaa35eae768888ea2ca04d6a#diff-4ba18aeab10172a7e9d94df414e6ede7))
 - Configure CMake for the GGC5 Compiler
   - ```cmake -DCMAKE_C_COMPILER=/usr/bin/gcc-5 -DCMAKE_CXX_COMPILER=/usr/bin/g++-5 ...```
+
+## Issues
+### Loading shared Libs
+Even if you could found soprano and sempr by ```pkg-config --libs *``` its possible that ld will not found the shared libraries and you will get a message like this:
+
+``` error while loading shared libraries: libsoprano.so.5: cannot open shared object file: No such file or directory ```
+
+To fix this you also have to set the ```LD_LIBRARY_PATH``` environment variable.
+``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/soprano_qt5/install/lib/ ```
