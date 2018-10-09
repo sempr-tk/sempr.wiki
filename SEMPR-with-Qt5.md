@@ -110,7 +110,7 @@ Afterwards, clone the soprano repository which is patched for qt5-support, build
 mkdir soprano_qt5 && cd soprano_qt5
 mkdir install
 
-git clone https://github.com/sempr-tk/soprano_qt5
+git clone https://github.com/sempr-tk/soprano_qt5.git
 cd soprano
 
 # compile with qt5
