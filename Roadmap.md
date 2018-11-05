@@ -9,7 +9,7 @@
 * Parallelism [#18](https://github.com/sempr-tk/sempr/issues/18) (via OpenMPI?)
 
 ## Future bigger changes:
-* Real 3D geometry handling [#14](https://github.com/sempr-tk/sempr/issues/14)
+* Real 3D geometry handling [#14](https://github.com/sempr-tk/sempr/issues/14) (GPL!)
 
 ## Before final major release:
 * Consistent code format
