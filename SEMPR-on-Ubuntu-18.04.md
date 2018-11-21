@@ -23,3 +23,8 @@ Even if you could found soprano and sempr by ```pkg-config --libs *``` its possi
 
 To fix this you also have to set the ```LD_LIBRARY_PATH``` environment variable.
 ``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/soprano_qt5/install/lib/ ```
+
+## Other Distribution`s
+* Debian Stretch - Will not work (ODB Pragma Type Error)
+* Debian Buster - Will not work (Seg Fault in ODB GCC Plugin)
+* Arch - Will not work (Broken ODB AUR Package - Selfcompiled will throw Seg Fault)
