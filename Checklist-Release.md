@@ -8,6 +8,7 @@
 
 Additional points for a release:
 * Update ChangeLog
+* Check which header are for external usage as library api and which are only internal once
 * Review changes of the documentation (in code and readme).
 
 After a release:
