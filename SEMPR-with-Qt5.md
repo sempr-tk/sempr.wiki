@@ -111,7 +111,7 @@ mkdir soprano_qt5 && cd soprano_qt5
 mkdir install
 
 git clone https://github.com/sempr-tk/soprano_qt5.git
-cd soprano
+cd soprano_qt5
 
 # compile with qt5
 mkdir build && cd build
