@@ -2,10 +2,19 @@
 
 based on [Issue #41](https://github.com/sempr-tk/sempr/issues/41) this page will provide a workaround to compile and run SEMPR on Ubuntu 18.04.
 
-## Workaround by ODB Upgrade
-will coming soon ...
+## Workaround by ODB upgrade
+- Install ODB Packages regular 
+- Upgrade to ODB Package from [Ubuntu Disco](https://packages.ubuntu.com/de/disco/odb) / [Debian Buster](https://packages.debian.org/buster/odb)
+  - ```wget http://ftp.de.debian.org/debian/pool/main/o/odb/odb_2.4.0-10_amd64.deb```
+  - ```sudo dpkg -i odb_2.4.0-10_amd64.deb```
+  - ```rm odb_2.4.0-10_amd64.deb```
+- Install GCC8 and set it as default compiler, [see](https://askubuntu.com/questions/1028601/install-gcc-8-only-on-ubuntu-18-04)
+  - ```sudo apt-get install gcc-8 g++-8```
+  - ```sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 800 --slave /usr/bin/g++ g++ /usr/bin/g++-8```
 
-## Workaround by ODB Downgrade
+As alternative to GCC 8 as default compiler you could change it manual by ```sudo update-alternatives --config gcc``` or set it only in this cmake project as compiler like in the downgrade workaround below.
+
+## Workaround by ODB downgrade
 - Downgrade to [Xenia ODB Package](https://packages.ubuntu.com/de/xenial/odb)
   - ```wget http://de.archive.ubuntu.com/ubuntu/pool/universe/o/odb/odb_2.4.0-4build1_amd64.deb```
   - ```sudo dpkg -i odb_2.4.0-4build1_amd64.deb```
