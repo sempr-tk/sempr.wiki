@@ -2,7 +2,10 @@
 
 based on [Issue #41](https://github.com/sempr-tk/sempr/issues/41) this page will provide a workaround to compile and run SEMPR on Ubuntu 18.04.
 
-## Workaround
+## Workaround by ODB Upgrade
+will coming soon ...
+
+## Workaround by ODB Downgrade
 - Downgrade to [Xenia ODB Package](https://packages.ubuntu.com/de/xenial/odb)
   - ```wget http://de.archive.ubuntu.com/ubuntu/pool/universe/o/odb/odb_2.4.0-4build1_amd64.deb```
   - ```sudo dpkg -i odb_2.4.0-4build1_amd64.deb```
@@ -25,6 +28,7 @@ To fix this you also have to set the ```LD_LIBRARY_PATH``` environment variable.
 ``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/soprano_qt5/install/lib/ ```
 
 ## Other Distribution`s
-* Debian Stretch - Will not work (ODB Pragma Type Error)
-* Debian Buster - Will not work (Seg Fault in ODB GCC Plugin)
+* Debian (9) Stretch - Will not work (ODB Pragma Type Error)
+* Debian (10) Buster - Worked with soprano_qt5 and gcc 8 with odb 2.4.0-10 - without this workaround (old Buster issue seems to be fixed)
 * Arch - Will not work (Broken ODB AUR Package - Selfcompiled will throw Seg Fault)
+* Ubuntu 19.10 - Worked with soprano_qt5 and gcc 9 with odb 2.4.0-12 - without this workaround 
